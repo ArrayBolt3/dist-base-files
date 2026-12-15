@@ -399,6 +399,7 @@ for linux in ${reverse_sorted_list}; do
     # TRANSLATORS: %s is replaced with an OS name
     ## Kicksecure patch - this file is not supposed to write the "advanced
     ## options" boot entries.
+    ## Kicksecure patch - add boot mode to entry ID to avoid duplicates.
     #echo "submenu '$(gettext_printf "Advanced options for %s" "${OS}" | grub_quote)' \$menuentry_id_option 'gnulinux-${boot_mode_id:-simple}-advanced-$boot_device_id' {"
     is_top_level=false
   fi
